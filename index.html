@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Proof I Am Not a Robot</title>
+</head>
+<body>
+<main>
+<h1>Proof I Am Not a Robot</h1>
+<p id="answer">Loading the proof&hellip;</p>
+<p>The proof lives in <a href="answer.txt">answer.txt</a>.</p>
+</main>
+<script>
+fetch("answer.txt")
+  .then(function (response) { return response.text(); })
+  .then(function (text) {
+    document.getElementById("answer").textContent = text;
+  });
+</script>
+</body>
+</html>
